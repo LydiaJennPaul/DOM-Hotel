@@ -1,0 +1,114 @@
+/* 1. The Background and Page Layout */
+body {
+    font-family: 'Playfair Display', serif; /* A classic hotel-style font */
+    background-color: #f2f7f8; /* A soft, warm cream color */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    color: #333;
+}
+
+/* 2. The Main Title */
+h1 {
+    color: #1a2a3a; /* Deep Navy Blue */
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 3. The Booking Form Container */
+#formtag {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 15px;
+    margin-bottom: 50px;
+    border-top: 5px solid #59c58a; /* Gold accent line */
+}
+
+/* 4. Input Boxes Styling */
+input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #3245d1; /* Changes to gold when you click to type */
+}
+
+/* 5. The "Book" Button */
+#addbtn {
+    background-color: #d8336d;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#addbtn:hover {
+    background-color: #c5a059; /* Turns gold when mouse touches it */
+}
+
+/* 6. The Display Area for Bookings */
+#displaydiv {
+    width: 100%;
+    max-width: 800px;
+}
+
+/* 7. Each Booking Row (The dynamic div) */
+#displaydiv > div {
+    background: white;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 8. Making inputs in the list look like text labels Descendant Selector combined with an Attribute Selector */
+#displaydiv input[readonly] {
+    border: none;
+    background: transparent;
+    font-weight: bold;
+    color: #1a2a3a;
+    cursor: default;
+}
+
+/* 9. Action Buttons (Edit, Save, Delete) */
+button {
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+/* Specific Button Colors Pseudo-class Selector. Specifically, it uses the :nth-of-type() selector to pick elements based on their order. */
+button:nth-of-type(1) { background-color: #3498db; color: white; } /* Edit - Blue */
+button:nth-of-type(2) { background-color: #27ae60; color: white; } /* Save - Green */
+button:nth-of-type(3) { background-color: #e74c3c; color: white; } /* Delete - Red */
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+/* button:nth-of-type(1) button: This tells the computer to look for button tags.
+
+:: This colon starts the "pseudo-class," which is a special state or position.
+
+nth-of-type(n): This is the instruction. The "n" is the number of the button the computer should count */
